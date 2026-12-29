@@ -1,0 +1,5 @@
+steps:
+- name: ubuntu
+  args: ['test', '-f', 'cloudbuild.yaml']
+options:
+  logging: NONE
